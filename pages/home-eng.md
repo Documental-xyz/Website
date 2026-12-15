@@ -632,12 +632,30 @@ components:
         paddingTop: false
         paddingBottom: false
         invertOnMobile: false
-        columnsAlign: 33-66
+        columnsAlign: 66-33
         column1:
           components:
             - type: Text
               hasDropCap: false
               content: '##### DOCUMENTAL is developed by Agência Autônoma: cidades, territórios e direitos, a spatial justice laboratory at FAU-UnB, and by MediaLab (UFRJ).'
+            - type: Spacer
+              desktop: 80px
+              tablet: 40px
+              mobile: 40px
+            - type: Text
+              hasDropCap: false
+              content: |-
+                **Direction** Paulo Tavares e Fernanda Bruno
+
+                **Coordination** Paula Marujo
+
+                **Implementation** Julia Veras
+
+                **Front-end** **Development** atonal.studio 
+
+                **Programming and app development** Thiago Paixão
+
+                **The** [**first version of the platform**](http://v1.documental.xyz/) was developed in 2019 with the participation of researchers and designers Marlus Araújo, Adriano Belisário and Rafael Bantu.
         column2:
           components:
             - type: InnerColumns
