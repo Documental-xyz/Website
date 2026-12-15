@@ -135,9 +135,9 @@ components:
               mobile: ''
             - type: Button
               link:
-                url: /docs
+                url: https://github.com/Documental-xyz/Docs/releases/download/v1.0.0/Documental_Installation_and_User_Guide_EN.pdf
                 target: _self
-                text: Installation and use guide
+                text: Download the Installation and User guide
               icon: ''
               size: ''
   - type: Group
@@ -632,18 +632,43 @@ components:
         paddingTop: false
         paddingBottom: false
         invertOnMobile: false
-        columnsAlign: 33-66
+        columnsAlign: 66-33
         column1:
           components:
             - type: Text
               hasDropCap: false
               content: '##### DOCUMENTAL is developed by Agência Autônoma: cidades, territórios e direitos, a spatial justice laboratory at FAU-UnB, and by MediaLab (UFRJ).'
+            - type: Spacer
+              desktop: 80px
+              tablet: 40px
+              mobile: 40px
+            - type: InnerColumns
+              column1:
+                components:
+                  - type: Text
+                    hasDropCap: false
+                    content: |-
+                      **Direction** Paulo Tavares e Fernanda Bruno
+
+                      **Coordination** Paula Marujo
+
+                      **Implementation** Julia Veras
+              column2:
+                components:
+                  - type: Text
+                    hasDropCap: false
+                    content: |-
+                      **Front-end** **Development** atonal.studio 
+
+                      **Programming and app development** Thiago Paixão
+
+                      **Collaborators to the Version 1.0** Marlus Araújo, Adriano Belisário e Rafael Bantú
         column2:
           components:
             - type: InnerColumns
               column1:
                 components:
-                  - type: Text
+                  - type: LogosGroup
                     hasDropCap: false
                     content: |-
                       **Direction** Paulo Tavares e Fernanda Bruno
@@ -651,33 +676,37 @@ components:
                       **Coordination** Paula Marujo
 
                       **Implementation** Julia Veras
+                    logos:
+                      - image: /uploads/logo_autonoma_advocacia_WHITE.png
+                        link:
+                          url: https://www.advocacia.autonoma.xyz/
+                          target: ''
+                          customTarget: ''
+                          title: ''
               column2:
                 components:
-                  - type: Text
+                  - type: LogosGroup
                     hasDropCap: false
                     content: |-
                       **Front-end** **Development** atonal.studio 
 
                       **Programming and app development** Thiago Paixão
+                    logos:
+                      - image: /uploads/logo-novo-medialab_vetor-copy-branco.png
+                        link:
+                          url: https://medialabufrj.net/
+                          target: ''
+                          customTarget: ''
+                          title: ''
             - type: Spacer
-              desktop: 50px
-              tablet: 25px
-              mobile: 25px
-            - type: Text
-              hasDropCap: false
-              content: '**The** [**first version of the platform**](http://v1.documental.xyz) was developed in 2019 with the participation of researchers and designers Marlus Araújo, Adriano Belisário and Rafael Bantu.'
-            - type: LogosGroup
-              logos:
-                - image: /uploads/logo_autonoma_advocacia_BLACK.png
-                  link:
-                    url: https://www.advocacia.autonoma.xyz/
-                    target: ''
-                    customTarget: ''
-                    title: ''
-                - image: /uploads/logo-novo-medialab_escuro-1.png
-                  link:
-                    url: https://medialabufrj.net/
-                    target: ''
-                    customTarget: ''
-                    title: ''
+              desktop: 80px
+              tablet: 40px
+              mobile: 40px
+            - type: Button
+              link:
+                url: mailto:documental@autonoma.xyz
+                target: _self
+                text: Contact us
+              icon: ''
+              size: wide
 ---

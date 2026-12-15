@@ -59,7 +59,7 @@ components:
     backgroundMedia:
       - type: backgroundVideo
         videoSrc: /uploads/usar-esse.mp4
-    overlay: ''
+    overlay: light
     components:
       - type: Columns
         paddingTop: true
@@ -101,7 +101,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: false
@@ -126,7 +126,7 @@ components:
               link:
                 url: '#Downloads'
                 target: _self
-                text: Baixar app DOCUMENTAL
+                text: Baixar o app DOCUMENTAL
               icon: ''
               size: ''
             - type: Spacer
@@ -135,9 +135,9 @@ components:
               mobile: ''
             - type: Button
               link:
-                url: /docs
+                url: https://github.com/Documental-xyz/Docs/releases/download/v1.0.0/Documental_Guia_de_Instalacao_e_Uso_PT.pdf
                 target: _self
-                text: Guia de Instalação e uso
+                text: Baixar o Guia de Instalação e Uso
               icon: ''
               size: ''
   - type: Group
@@ -154,7 +154,7 @@ components:
     backgroundMedia:
       - type: backgroundImage
         imgSrc: /uploads/captura-de-tela-2026-08-19-as-12.10.11.png
-    overlay: ''
+    overlay: light
     components:
       - type: Columns
         paddingTop: true
@@ -197,7 +197,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: false
@@ -273,7 +273,7 @@ components:
     backgroundMedia:
       - type: backgroundImage
         imgSrc: /uploads/memoria-capa.jpg
-    overlay: ''
+    overlay: light
     components:
       - type: Columns
         paddingTop: true
@@ -334,7 +334,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: false
@@ -360,7 +360,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: true
@@ -455,7 +455,7 @@ components:
     bgColor: Highlight
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: true
@@ -495,7 +495,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: false
@@ -567,7 +567,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: false
@@ -676,7 +676,6 @@ components:
                       Thiago Paixão
 
                       **Colaboradores Versão 1.0**
-
 
                       Marlus Araújo, Adriano Belisário e Rafael Bantu
         column2:
