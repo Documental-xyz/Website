@@ -117,7 +117,7 @@ components:
             mobile: 400px
           - type: Text
             hasDropCap: false
-            content: "##### This story demonstrates the timeline of Syokimau's fight for clean air – tracing how a decade of regulatory failure, unchecked urban growth, and toxic factory emissions forced a residential community to take on heavy industry and demand the simple enforcement of the law."
+            content: "##### This story demonstrates the timeline of Syokimau's fight for clean air, tracing how a decade of regulatory failure, unchecked urban growth, and toxic factory emissions forced a residential community to take on heavy industry and demand the simple enforcement of the law."
           - type: Spacer
             desktop: 300px
             tablet: 150px
@@ -302,13 +302,21 @@ components:
     backgroundMedia: []
     overlay: none
     components:
+      - type: Spacer
+        desktop: 100px
+        tablet: 50px
+        mobile: 50px
       - type: Column
         paddingTop: true
-        paddingBottom: false
+        paddingBottom: true
         components:
           - type: Text
             hasDropCap: false
-            content: '#### Before tracing the pollution dispute, there is another question: who was already living in Syokimau when the factory became part of the landscape?'
+            content: '### Before tracing the pollution dispute, there is another question: who was already living in Syokimau when the factory became part of the landscape?'
+      - type: Spacer
+        desktop: 300px
+        tablet: 100px
+        mobile: 100px
       - type: ImageBlock
         wideImage: false
         src: /uploads/2009.jpg
@@ -600,13 +608,6 @@ components:
     backgroundMedia: []
     overlay: none
     components:
-      - type: Column
-        paddingTop: true
-        paddingBottom: true
-        components:
-          - type: Text
-            hasDropCap: false
-            content: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
       - type: Column
         paddingTop: false
         paddingBottom: false
