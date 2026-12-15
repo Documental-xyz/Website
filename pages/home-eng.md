@@ -642,26 +642,33 @@ components:
               desktop: 80px
               tablet: 40px
               mobile: 40px
-            - type: Text
-              hasDropCap: false
-              content: |-
-                **Direction** Paulo Tavares e Fernanda Bruno
+            - type: InnerColumns
+              column1:
+                components:
+                  - type: Text
+                    hasDropCap: false
+                    content: |-
+                      **Direction** Paulo Tavares e Fernanda Bruno
 
-                **Coordination** Paula Marujo
+                      **Coordination** Paula Marujo
 
-                **Implementation** Julia Veras
+                      **Implementation** Julia Veras
+              column2:
+                components:
+                  - type: Text
+                    hasDropCap: false
+                    content: |-
+                      **Front-end** **Development** atonal.studio 
 
-                **Front-end** **Development** atonal.studio 
+                      **Programming and app development** Thiago Paixão
 
-                **Programming and app development** Thiago Paixão
-
-                **The** [**first version of the platform**](http://v1.documental.xyz/) was developed in 2019 with the participation of researchers and designers Marlus Araújo, Adriano Belisário and Rafael Bantu.
+                      **Collaborators to the Version 1.0** Marlus Araújo, Adriano Belisário e Rafael Bantú
         column2:
           components:
             - type: InnerColumns
               column1:
                 components:
-                  - type: Text
+                  - type: LogosGroup
                     hasDropCap: false
                     content: |-
                       **Direction** Paulo Tavares e Fernanda Bruno
@@ -669,33 +676,35 @@ components:
                       **Coordination** Paula Marujo
 
                       **Implementation** Julia Veras
+                    logos:
+                      - image: /uploads/logo_autonoma_advocacia_WHITE 2.png
+                        link:
+                          url: https://www.advocacia.autonoma.xyz/
+                          target: ''
+                          customTarget: ''
+                          title: ''
               column2:
                 components:
-                  - type: Text
+                  - type: LogosGroup
                     hasDropCap: false
                     content: |-
                       **Front-end** **Development** atonal.studio 
 
                       **Programming and app development** Thiago Paixão
+                    logos:
+                      - image: /uploads/logo-novo-medialab_vetor-copy-branco 3.png
+                        link:
+                          url: https://medialabufrj.net/
+                          target: ''
+                          customTarget: ''
+                          title: ''
             - type: Spacer
-              desktop: 50px
-              tablet: 25px
-              mobile: 25px
+              desktop: 80px
+              tablet: 40px
+              mobile: 40px
             - type: Text
               hasDropCap: false
-              content: '**The** [**first version of the platform**](http://v1.documental.xyz) was developed in 2019 with the participation of researchers and designers Marlus Araújo, Adriano Belisário and Rafael Bantu.'
+              content: ''
             - type: LogosGroup
-              logos:
-                - image: /uploads/logo_autonoma_advocacia_BLACK.png
-                  link:
-                    url: https://www.advocacia.autonoma.xyz/
-                    target: ''
-                    customTarget: ''
-                    title: ''
-                - image: /uploads/logo-novo-medialab_escuro-1.png
-                  link:
-                    url: https://medialabufrj.net/
-                    target: ''
-                    customTarget: ''
-                    title: ''
+              logos: []
 ---
