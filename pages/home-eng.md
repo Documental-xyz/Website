@@ -135,9 +135,9 @@ components:
               mobile: ''
             - type: Button
               link:
-                url: /docs
+                url: https://github.com/Documental-xyz/Docs/releases/download/v1.0.0/Documental_Installation_and_User_Guide_EN.pdf
                 target: _self
-                text: Installation and user guide
+                text: Download the Installation and User guide
               icon: ''
               size: ''
   - type: Group
