@@ -137,7 +137,7 @@ components:
               link:
                 url: /docs
                 target: _self
-                text: Installation and use guide
+                text: Installation and user guide
               icon: ''
               size: ''
   - type: Group
@@ -677,7 +677,7 @@ components:
 
                       **Implementation** Julia Veras
                     logos:
-                      - image: /uploads/logo_autonoma_advocacia_WHITE 2.png
+                      - image: /uploads/logo_autonoma_advocacia_WHITE.png
                         link:
                           url: https://www.advocacia.autonoma.xyz/
                           target: ''
@@ -692,7 +692,7 @@ components:
 
                       **Programming and app development** Thiago Paixão
                     logos:
-                      - image: /uploads/logo-novo-medialab_vetor-copy-branco 3.png
+                      - image: /uploads/logo-novo-medialab_vetor-copy-branco.png
                         link:
                           url: https://medialabufrj.net/
                           target: ''
@@ -702,9 +702,11 @@ components:
               desktop: 80px
               tablet: 40px
               mobile: 40px
-            - type: Text
-              hasDropCap: false
-              content: ''
-            - type: LogosGroup
-              logos: []
+            - type: Button
+              link:
+                url: mailto:documental@autonoma.xyz
+                target: _self
+                text: Contact us
+              icon: ''
+              size: wide
 ---
